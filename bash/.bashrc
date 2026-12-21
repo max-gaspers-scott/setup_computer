@@ -34,7 +34,7 @@ source ~/setup_computer/.linode-env/bin/activate
 
 function fsr() {
   local trm="$1"
-  ls | rg $trm | awk '{print $NF}'
+  ls | rg $trm | head -n 1 | awk '{print $NF}'
 }
 
 
