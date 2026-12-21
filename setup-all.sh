@@ -40,3 +40,7 @@ cd "$(dirname "${BASH_SOURCE[0]}")" || exit 1
 . ./cbonsai.sh
 . ./setup-linear.sh
 . ./chat.sh
+. ./dust.sh
+. ./deepclean.sh
+. ./timg.sh
+. ./astro.sh
